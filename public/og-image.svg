@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#241F60"/>
+  <rect x="0" y="0" width="1200" height="630" fill="url(#grad)" opacity="0.3"/>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#241F60"/>
+      <stop offset="100%" stop-color="#A50F15"/>
+    </linearGradient>
+  </defs>
+  <circle cx="900" cy="150" r="200" fill="#A50F15" opacity="0.15"/>
+  <circle cx="200" cy="500" r="150" fill="#A50F15" opacity="0.1"/>
+  <text x="80" y="280" font-family="system-ui, sans-serif" font-size="72" font-weight="700" fill="white" letter-spacing="2">SEMZON</text>
+  <text x="80" y="340" font-family="system-ui, sans-serif" font-size="28" font-weight="500" fill="#A50F15" letter-spacing="6">ENGINEERING</text>
+  <text x="80" y="420" font-family="system-ui, sans-serif" font-size="32" font-weight="400" fill="white" opacity="0.8">Engineering Tomorrow's Industrial Excellence</text>
+  <text x="80" y="520" font-family="system-ui, sans-serif" font-size="20" fill="white" opacity="0.5">Lahore, Pakistan � Since 1980</text>
+</svg>

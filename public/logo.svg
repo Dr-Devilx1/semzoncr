@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" aria-label="SEMZON Engineering">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#241F60"/>
+      <stop offset="100%" stop-color="#A50F15"/>
+    </linearGradient>
+  </defs>
+  <!-- Gear icon -->
+  <g transform="translate(4, 8)">
+    <circle cx="20" cy="20" r="18" stroke="#241F60" stroke-width="2" fill="none"/>
+    <circle cx="20" cy="20" r="6" fill="#A50F15"/>
+    <path d="M20 2v6M20 32v6M2 20h6M32 20h6M7.5 7.5l4.2 4.2M28.3 28.3l4.2 4.2M7.5 32.5l4.2-4.2M28.3 11.7l4.2-4.2" stroke="#241F60" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="52" y="36" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="700" fill="#241F60" letter-spacing="2">SEMZON</text>
+  <text x="52" y="50" font-family="system-ui, -apple-system, sans-serif" font-size="9" font-weight="500" fill="#A50F15" letter-spacing="3.5">ENGINEERING</text>
+</svg>
